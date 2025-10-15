@@ -9,7 +9,7 @@
     "test": "jest"
   },
   "dependencies": {
-    "expo": "~37.0.3",
+    "expo": "~48.0.0",
     "jest": "^25.5.4",
     "moment": "^2.25.1",
     "react": "~16.9.0",
